@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>知会 — 把通知排成通知</title>
+<meta name="description" content="知会是一款离线的通知排版工具：粘贴随手写的通知，自动排成规范格式。支持导入自定义模板、内置两套公文字体，Windows 与 Android 可用，无需登录，内容不出本机。">
+<meta name="theme-color" content="#f2eee3">
+<meta property="og:type" content="website">
+<meta property="og:title" content="知会 — 把通知排成通知">
+<meta property="og:description" content="粘贴随手写的通知，自动排成规范格式。自定义模板、两套公文字体，Windows 与 Android 可用，无需登录，内容不出本机。">
+<meta property="og:image" content="assets/shots/template.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="#top" aria-label="知会，回到顶部">
+      <img src="assets/icon.png" width="36" height="36" alt="">
+      <span class="brand__text"><strong>知会</strong><span>通知排版</span></span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="#demo">试一试</a>
+      <a href="#templates">模板</a>
+      <a href="#type">字体</a>
+      <a href="#privacy">隐私</a>
+      <a href="#download">下载</a>
+    </nav>
+    <a class="btn btn--small btn--seal" href="#download">下载 3.3.0</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <p class="kicker"><span class="kicker__line" aria-hidden="true"></span>离线通知排版工具</p>
+        <h1>把随手写的通知，<br><span class="h1-line">排成一份<br>能发的通知。</span></h1>
+        <p class="lead">粘贴群聊、备忘录里的原话。时间、地点、人员、议程自动归位；自定义模板、两套字体，全都在本地。</p>
+        <div class="hero__actions">
+          <a class="btn btn--seal" href="#download">下载 3.3.0</a>
+          <a class="btn btn--line" href="#demo">网页里先试一段</a>
+        </div>
+        <p class="hero__meta"><span class="meta-line">3.3 MB / Android 6.0+</span><span class="meta-sep" aria-hidden="true"></span><span class="meta-line">145 MB / Windows 10/11 x64</span></p>
+        <ul class="trust" aria-label="产品特点">
+          <li>无需登录</li>
+          <li>内容不出本机</li>
+          <li>安卓零权限</li>
+        </ul>
+      </div>
+
+      <div class="stage" aria-label="原稿与成稿对照">
+        <span class="crop crop--tl" aria-hidden="true"></span>
+        <span class="crop crop--tr" aria-hidden="true"></span>
+        <span class="crop crop--bl" aria-hidden="true"></span>
+        <span class="crop crop--br" aria-hidden="true"></span>
+
+        <article class="sheet sheet--raw" aria-label="原稿">
+          <span class="raw__tag">原稿</span>
+          <p class="raw__title">部门工作交流例会</p>
+          <p>各位同事，2027年3月12日（周五）下午3:00，我们在创意中心A座305会议室开例会，项目组全体成员都要参加。</p>
+          <p>会上各小组汇报近期进展、待协调事项与下阶段安排。</p>
+          <p>无法参加的成员请提前向小组负责人报备，记得携带笔记本，记录待办事项。</p>
+          <p>项目协作组办公室<br>2027年3月8日</p>
+          <span class="raw__mark raw__mark--1" aria-hidden="true"></span>
+          <span class="raw__mark raw__mark--2" aria-hidden="true"></span>
+        </article>
+
+        <article class="sheet sheet--final" aria-label="排版后的成稿">
+          <p class="sheet__title">【部门工作交流例会】</p>
+          <p class="sheet__notice">通知📢</p>
+          <span class="sheet__rule" aria-hidden="true"></span>
+          <p class="sheet__greeting">各位同事：</p>
+          <p class="sheet__intro">关于部门工作交流例会具体安排如下：</p>
+
+          <div class="sheet__section">
+            <p class="sheet__h"><span>一、</span>时间⏰</p>
+            <p>2027年3月12日（周五）15:00</p>
+          </div>
+          <div class="sheet__section">
+            <p class="sheet__h"><span>二、</span>地点📍</p>
+            <p>创意中心A座305会议室</p>
+          </div>
+          <div class="sheet__section">
+            <p class="sheet__h"><span>三、</span>参会人员👥</p>
+            <p>项目组全体成员</p>
+          </div>
+          <div class="sheet__section">
+            <p class="sheet__h"><span>四、</span>会议议程📋</p>
+            <p>1. 各小组汇报近期进展、待协调事项与下阶段安排</p>
+          </div>
+          <div class="sheet__section">
+            <p class="sheet__h"><span>五、</span>其他要求💡</p>
+            <p>1. 无法参加的成员请提前向小组负责人报备</p>
+            <p>2. 请携带笔记本，记录待办事项</p>
+          </div>
+
+          <div class="sheet__sign">
+            <p>项目协作组办公室</p>
+            <p>2027年3月8日</p>
+          </div>
+
+          <div class="seal" aria-label="知会，仅在本机处理">
+            <span>知会</span>
+            <small>仅本机</small>
+          </div>
+        </article>
+
+        <p class="note note--title">标题 / 方正小标宋简</p>
+        <p class="note note--sign">落款 / 右对齐</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="demo" id="demo">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-label section-label--light">先试一段</p>
+        <h2>你只管把话写清楚。</h2>
+        <p class="section-lead">左边是随手写的，右边是排好的。改几个字，再点一次。</p>
+      </div>
+
+      <div class="demo__grid">
+        <div class="composer">
+          <div class="composer__bar">
+            <span>原稿</span>
+            <span class="composer__hint">粘贴群聊 / 备忘录</span>
+          </div>
+          <div class="demo-switch" role="group" aria-label="示例通知">
+            <button type="button" data-sample="meeting" class="is-active">会议通知</button>
+            <button type="button" data-sample="club">社团招新</button>
+            <button type="button" data-sample="activity">活动报名</button>
+          </div>
+          <label class="sr-only" for="demoInput">输入一段通知原稿</label>
+          <textarea id="demoInput" spellcheck="false">部门工作交流例会
+各位同事，2027年3月12日（周五）下午3:00，我们在创意中心A座305会议室开例会，项目组全体成员都要参加。
+会上各小组汇报近期进展、待协调事项与下阶段安排。
+无法参加的成员请提前向小组负责人报备，记得携带笔记本，记录待办事项。
+项目协作组办公室
+2027年3月8日</textarea>
+          <div class="composer__actions">
+            <button class="btn btn--seal" id="demoFormat" type="button">排一下</button>
+            <button class="btn btn--ghost" id="demoReset" type="button">填入示例</button>
+          </div>
+          <ul class="checks" id="demoChecks" aria-label="字段识别情况">
+            <li data-key="time">时间</li>
+            <li data-key="place">地点</li>
+            <li data-key="attendees">人员</li>
+            <li data-key="agenda">议程</li>
+            <li data-key="requirements">要求</li>
+          </ul>
+        </div>
+
+        <div class="demo__output">
+          <div class="composer__bar composer__bar--light">
+            <span>成稿</span>
+            <span class="composer__hint">默认模板</span>
+            <button class="mini-copy" id="demoCopy" type="button">复制</button>
+          </div>
+          <div class="paper paper--demo" id="demoPaper" aria-live="polite"><noscript><p class="demo-empty">启用 JavaScript 后，可在这里试用排版。</p></noscript></div>
+        </div>
+      </div>
+
+      <p class="demo__foot">网页演示只跑默认模板，不会上传。下载版还有自定义模板、双字体和分享图。</p>
+    </div>
+  </section>
+
+  <section class="templates" id="templates">
+    <div class="wrap templates__grid">
+      <div class="templates__copy">
+        <p class="section-label">自定义模板</p>
+        <h2>模板不是写死的。<br>导入你单位的格式。</h2>
+        <p class="section-lead">把现有通知存成 .txt 或 .md，用 <code>{{字段}}</code> 标出要填的位置；也可以直接粘贴整篇范文。保存后与默认模板并列切换，随时删除。</p>
+
+        <ol class="steps">
+          <li><span class="steps__n">01</span><div><strong>导入或粘贴</strong><p>支持 .txt / .md，也可以把当前排好的通知直接生成模板。</p></div></li>
+          <li><span class="steps__n">02</span><div><strong>保存并使用</strong><p>模板存在本机，不登录、不同步；保存后立即出现在模板下拉框。</p></div></li>
+          <li><span class="steps__n">03</span><div><strong>随时切换</strong><p>默认模板和自定义模板并行，互不覆盖；不需要时直接删除。</p></div></li>
+        </ol>
+
+        <p class="callout"><span aria-hidden="true"></span>自定义模板只改变输出骨架，字段识别、手动微调、双字体和分享图都照常工作。</p>
+      </div>
+
+      <figure class="shot">
+        <div class="shot__frame">
+          <img src="assets/shots/template.png" width="1440" height="1100" alt="知会桌面端排版界面">
+        </div>
+        <figcaption>模板、排版、复制都在同一处完成</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="type" id="type">
+    <div class="wrap">
+      <div class="type__head">
+        <div>
+          <p class="section-label">字体</p>
+          <h2>公文的体面，<br>一半在版式，<br>一半在字。</h2>
+        </div>
+        <p class="section-lead">标题用方正小标宋简，正文用仿宋_GB2312。两套字体都随安装包走，不联网下载。</p>
+      </div>
+
+      <div class="type__grid">
+        <div class="spec">
+          <span class="spec__glyph" aria-hidden="true">通</span>
+          <p class="spec__name">方正小标宋简</p>
+          <p class="spec__role">标题 / 段落标题 / 品牌字</p>
+          <p class="spec__sample spec__sample--song">通知应该有一份通知的样子。</p>
+        </div>
+        <div class="spec spec--fang">
+          <span class="spec__glyph" aria-hidden="true">通</span>
+          <p class="spec__name">仿宋_GB2312</p>
+          <p class="spec__role">正文 / 导语 / 议程 / 落款</p>
+          <p class="spec__sample spec__sample--fang">通知应该有一份通知的样子。</p>
+        </div>
+      </div>
+
+      <p class="type__foot">正文可在右上角随时切换「仿宋 / 小标宋」；预览、纯文本和分享图同步更新。字体版权归原作者所有，仅建议用于个人或校内通知排版。</p>
+    </div>
+  </section>
+
+  <section class="privacy" id="privacy">
+    <div class="wrap privacy__grid">
+      <div class="privacy__copy">
+        <p class="section-label section-label--light">隐私</p>
+        <h2>你的通知，<br>不需要离开<br>这台电脑。</h2>
+        <p class="section-lead">不是“承诺不上传”。是它根本没有上传的权限，也没有可以登录的账号。</p>
+
+        <ul class="privacy__points">
+          <li><strong>安卓零权限</strong><span>没有 INTERNET，也没有存储、相机、定位。</span></li>
+          <li><strong>页面在安装包里</strong><span>整页 HTML、CSS、JS 和字体都编译进 APK，不读 assets、不碰本地服务。</span></li>
+          <li><strong>Windows 断网可用</strong><span>会话层取消所有 http/https/ws/wss 请求。</span></li>
+          <li><strong>模板只在本机</strong><span>桌面用 localStorage，安卓用应用私有 SharedPreferences。</span></li>
+        </ul>
+      </div>
+
+      <div class="manifest" aria-label="数据与权限清单">
+        <div class="manifest__head">
+          <span>数据与权限清单</span>
+          <small>知会 3.3.0</small>
+        </div>
+        <dl>
+          <div><dt>安卓权限</dt><dd>0 项</dd></div>
+          <div><dt>网络请求</dt><dd>0 次</dd></div>
+          <div><dt>登录 / 账号</dt><dd>无</dd></div>
+          <div><dt>上传 / 统计</dt><dd>无</dd></div>
+          <div><dt>模板存储</dt><dd>仅本机</dd></div>
+        </dl>
+        <div class="manifest__stamp" aria-hidden="true"><span>仅本机</span><small>LOCAL</small></div>
+        <p class="manifest__foot">飞行模式下，功能完全一样。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="download" id="download">
+    <div class="wrap">
+      <div class="download__head">
+        <p class="section-label">下载</p>
+        <h2>知会 3.3.0</h2>
+        <p class="section-lead">没有账号，没有订阅，没有内购。下载、解压、打开。</p>
+      </div>
+
+      <div class="downloads">
+        <article class="download-row">
+          <div class="os" aria-hidden="true">
+            <svg viewBox="0 0 48 48" role="img"><rect x="15" y="7" width="18" height="34" rx="3"/><path d="M22 11h4M22 37h4"/></svg>
+          </div>
+          <div class="download-info">
+            <h3>安卓版</h3>
+            <p>APK / 3.3 MB / Android 6.0+ / 零权限</p>
+            <p class="download-sub">直接安装。无需登录，安装后不申请任何权限。</p>
+          </div>
+          <a class="btn btn--seal" href="https://github.com/Qing000-Star/zhihui-site/releases/download/v3.3.0/zhihui-3.3.0.apk" download="知会-3.3.0.apk">下载 APK</a>
+        </article>
+
+        <article class="download-row">
+          <div class="os" aria-hidden="true">
+            <svg viewBox="0 0 48 48" role="img"><rect x="6" y="9" width="36" height="24" rx="2"/><path d="M17 41h14M24 33v8"/></svg>
+          </div>
+          <div class="download-info">
+            <h3>Windows 版</h3>
+            <p>ZIP / 145 MB / Windows 10/11 x64</p>
+            <p class="download-sub">便携包，解压后双击 <code>知会.exe</code>。整个文件夹可以复制到 U 盘。</p>
+          </div>
+          <a class="btn btn--ink" href="https://github.com/Qing000-Star/zhihui-site/releases/download/v3.3.0/zhihui-3.3.0-win32-x64.zip" download="知会-3.3.0-win32-x64.zip">下载 ZIP</a>
+        </article>
+      </div>
+
+      <div class="download__notes">
+        <p>Windows 未购买代码签名，首次运行若提示「已保护你的电脑」，点「更多信息」再点「仍要运行」。APK 使用 Android 调试证书，仅适合直接安装，不适合上架应用商店。</p>
+        <details class="checksum">
+          <summary>校验文件 SHA-256</summary>
+          <dl>
+            <div><dt>APK</dt><dd><code>be99afb150ef2be85b7e108d3c3275a1b4f310215736d550c93892919b3ffa7c</code></dd></div>
+            <div><dt>Windows ZIP</dt><dd><code>226f42e4933adf3953da2e97b8d60c5cc2c777d348286d27cb977c3e7b19263e</code></dd></div>
+          </dl>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="wrap">
+      <h2>第一次用，可能会问</h2>
+      <div class="faq__list">
+        <details>
+          <summary>安装时提示「未知来源」或 SmartScreen，怎么办？</summary>
+          <p>安卓在系统设置里允许本次安装未知来源应用即可。Windows 点「更多信息」→「仍要运行」。两个包都没有购买商业代码签名证书，所以系统会提示，不是病毒告警。</p>
+        </details>
+        <details>
+          <summary>没有网络，真的能用吗？</summary>
+          <p>能。安卓端没有 INTERNET 权限，页面、模板和字体都编译在 APK 里；Windows 端在会话层拦截所有网络请求。拔掉网线或开飞行模式，功能完全一样。</p>
+        </details>
+        <details>
+          <summary>我导入的模板会被上传吗？</summary>
+          <p>不会。模板只保存在本机：桌面用浏览器 localStorage，安卓用应用私有 SharedPreferences。没有账号、没有同步、没有统计。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div class="footer__brand">
+      <img src="assets/icon.png" width="28" height="28" alt="">
+      <span>知会｜通知排版</span>
+    </div>
+    <p>Windows 10/11 x64 / Android 6.0+</p>
+    <p>本页示例信息均为虚构，不对应任何真实组织；不收集任何数据。字体版权归原作者所有。</p>
+  </div>
+</footer>
+
+<script src="vendor/formatter.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
